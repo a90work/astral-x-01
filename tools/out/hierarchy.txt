@@ -1,0 +1,125 @@
+BodyUnderside [mesh BodyUnderside v=791 mat=Mechanical] T=0,0,0 R=-0.71,0,0,0.71 S=1,1,1
+  BodyWindshield [mesh BodyWindshield v=1535 mat=Glass] T=0,0,0 R=0,0,0,1 S=1,1,1
+  BodyWindshieldGasket [mesh BodyWindshieldGasket v=549 mat=] T=0,0,0 R=0,0,0,1 S=1,1,1
+  BodyWindshieldWipers [mesh BodyWindshieldWipers v=30429 mat=] T=0.68,-1.43,0.85 R=0,0,0,1 S=1,1,1
+  BodyWindshieldWipersBase [mesh BodyWindshieldWipersBase v=312 mat=] T=0,0,0 R=0,0,0,1 S=1,1,1
+  Engine [mesh Engine v=88 mat=Mechanical] T=0,-2.08,0.14 R=0,0,0,1 S=1,1,1
+  InteriorCage [mesh InteriorCage v=2006 mat=] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorDashMid [mesh InteriorDashMid v=377 mat=Interior 1] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorDashSides [mesh InteriorDashSides v=408 mat=Interior 3 Graphite] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorFloor [mesh InteriorFloor v=719 mat=] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorFloormats [mesh InteriorFloormats v=921 mat=Floormat] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorMid [mesh  v=3407 mat=Panel Sides,Panel Sides] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorPedalAccel [mesh InteriorPedalAccel v=281 mat=Floormat] T=-0.07,-1.46,0.13 R=0,0,0,1 S=1,1,1
+  InteriorPedalAccelArm [mesh InteriorPedalAccelArm v=147 mat=Hardware] T=-0.08,-1.46,0.13 R=0,0,0,1 S=1,1,1
+  InteriorPedalBrake [mesh InteriorPedalBrake v=484 mat=Floormat] T=0.08,-1.52,0.21 R=0,0,0,1 S=1,1,1
+  InteriorPedalBrakeArm [mesh InteriorPedalBrakeArm v=176 mat=Hardware] T=0.08,-1.43,0.13 R=0,0,0,1 S=1,1,1
+  InteriorPillar [mesh InteriorPillar v=1613 mat=] T=0,0,0 R=0,0,0,1 S=1,1,1
+  InteriorSeatsColor1 [mesh InteriorSeatsColor1 v=1828 mat=Interior 3 Graphite] T=0.51,-0.13,-0.16 R=0,0,0,1 S=1,1,1
+  InteriorSeatsColor2 [mesh InteriorSeatsColor2 v=1668 mat=Interior 2] T=0,-0.8,-0.19 R=0,0,0,1 S=1,1,1
+  InteriorSeatsFrame1 [mesh InteriorSeatsFrame1 v=4034 mat=] T=0,0.61,-0.18 R=0,0,0,1 S=1,1,1
+  InteriorSeatsFrame2 [mesh InteriorSeatsFrame2 v=1839 mat=] T=0,-0.8,-0.19 R=0,0,0,1 S=1,1,1
+  InteriorSteeringBase [mesh InteriorSteeringBase v=651 mat=] T=0,-0.93,0.64 R=0,0,0,1 S=1,1,1
+  InteriorSteeringCylinder [mesh InteriorSteeringCylinder v=1061 mat=] T=0,-1.16,0.55 R=0.19,-0.13,-0.02,0.97 S=1,1,1
+    InteriorSteeringEmblem [mesh InteriorSteeringEmblem v=72 mat=Hardware] T=0,0.25,0 R=-0.19,0,0,0.98 S=1,1,1
+    InteriorSteeringWheel04 [mesh InteriorSteeringWheel04 v=120 mat=] T=0,0.2,0 R=-0.19,0,0,0.98 S=1,1,1
+    InteriorSteeringWheel01 [mesh InteriorSteeringWheel01 v=750 mat=Interior 3 Graphite] T=0,0.25,0 R=-0.19,0,0,0.98 S=1,1,1
+    InteriorSteeringWheel02 [mesh InteriorSteeringWheel02 v=468 mat=Interior 1] T=0,0.25,0 R=-0.19,0,0,0.98 S=1,1,1
+    InteriorSteeringWheel03 [mesh InteriorSteeringWheel03 v=36 mat=Interior 1] T=0,0.25,0 R=-0.19,0,0,0.98 S=1,1,1
+  InteriorSteeringDash [mesh InteriorSteeringDash v=194 mat=Dashboard] T=-0.01,-1.02,0.61 R=0,0,0,1 S=1,1,1
+  InteriorSteeringDashColumn [mesh InteriorSteeringDashColumn v=124 mat=] T=-0.01,-1.02,0.61 R=0,0,0,1 S=1,1,1
+  InteriorSteeringHandleL [mesh InteriorSteeringHandleL v=284 mat=Hardware] T=0.07,-1.2,0.53 R=0,0,0,1 S=1,1,1
+  InteriorSteeringHandleR [mesh InteriorSteeringHandleR v=286 mat=Hardware] T=-0.07,-1.2,0.53 R=0,0,0,1 S=1,1,1
+  License Plate [mesh License Plate v=48 mat=License] T=0,1.89,0.26 R=0,0,0,1 S=1,1,1
+  BodyRoofPanel [mesh BodyRoofPanel v=1429 mat=Paint 2 Graphite] T=0,0,0 R=0,0,0,1 S=1,1,1
+  BodyRearPanelsColor1 [mesh BodyRearPanelsColor1 v=7726 mat=Paint 1 Graphite] T=0,1.93,0.42 R=0,0,0,-1 S=1,1,1
+    InteriorRearHatch [mesh InteriorRearHatch v=723 mat=] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+    InteriorRearPanels [mesh  v=2545 mat=Mechanical,Interior 1] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+    BodyWindowsRearSides [mesh BodyWindowsRearSides v=750 mat=Glass] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+    BodyTurnsignalsRear [mesh BodyTurnsignalsRear v=136 mat=Signallight] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+    BodyTaillightsPanels [mesh BodyTaillightsPanels v=1113 mat=] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+    BodyTaillights [mesh BodyTaillights v=192 mat=Brakelight] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+    BodyRearwindow [mesh BodyRearwindow v=1497 mat=Glass] T=0,-1.93,-0.43 R=0,0,0,1 S=1,1,1
+  BodyPillars [mesh BodyPillars v=3547 mat=Paint 1 Graphite] T=0,0,0 R=0,0,0,1 S=1,1,1
+  BodyPanelsColor2 [mesh BodyPanelsColor2 v=8865 mat=Paint 2 Graphite] T=0,0,0 R=0,0,0,1 S=1,1,1
+  BodyHood [mesh BodyHood v=7929 mat=Paint 1 Graphite] T=0,-2.38,0.18 R=0,0,0,-1 S=1,1,1
+    BodyHoodInterior01 [mesh BodyHoodInterior01 v=2401 mat=] T=0,2.38,-0.19 R=0,0,0,1 S=1,1,1
+    BodyHoodInterior02 [mesh BodyHoodInterior02 v=153 mat=] T=0,2.38,-0.19 R=0,0,0,1 S=1,1,1
+    BodyHoodTopgrill [mesh BodyHoodTopgrill v=1579 mat=Paint 2 Graphite] T=0,2.38,-0.19 R=0,0,0,1 S=1,1,1
+    BodyHoodUnder [mesh BodyHoodUnder v=294 mat=] T=0,2.38,-0.19 R=0,0,0,1 S=1,1,1
+    BodyHeadlights [mesh BodyHeadlights v=148 mat=Headlight] T=0,2.38,-0.19 R=0,0,0,1 S=1,1,1
+  BodyDoorRColor1 [mesh BodyDoorRColor1 v=1575 mat=Paint 1 Graphite] T=-1.09,-1,0.64 R=0,0,0,-1 S=1,1,1
+    BodyDoorRColor2 [mesh BodyDoorRColor2 v=894 mat=Paint 2 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRHandle01 [mesh BodyDoorRHandle01 v=173 mat=] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRHandle02 [mesh BodyDoorRHandle02 v=152 mat=Paint 2 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRMirror [mesh BodyDoorRMirror v=257 mat=Mirror] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRMirrorColor1 [mesh BodyDoorRMirrorColor1 v=376 mat=Paint 1 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRMirrorColor2 [mesh BodyDoorRMirrorColor2 v=912 mat=Paint 2 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRWindow [mesh BodyDoorRWindow v=743 mat=Glass] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorRWindowGasket [mesh BodyDoorRWindowGasket v=397 mat=] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorR01 [mesh  v=1100 mat=Mechanical,Interior 1] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorR02 [mesh InteriorDoorR02 v=521 mat=Interior 1] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorR03 [mesh InteriorDoorR03 v=167 mat=Interior 3 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorR04 [mesh InteriorDoorR04 v=64 mat=Interior 3 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorR05 [mesh InteriorDoorR05 v=162 mat=Interior 3 Graphite] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorR06 [mesh InteriorDoorR06 v=584 mat=Hardware] T=1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+  BodyDoorLColor1 [mesh BodyDoorLColor1 v=1561 mat=Paint 1 Graphite] T=1.09,-1,0.64 R=0,0,0,-1 S=1,1,1
+    InteriorDoorL04 [mesh InteriorDoorL04 v=60 mat=Interior 3 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorL01 [mesh  v=1098 mat=Mechanical,Interior 1] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorL02 [mesh InteriorDoorL02 v=509 mat=Interior 1] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorL03 [mesh InteriorDoorL03 v=168 mat=Interior 3 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorL05 [mesh InteriorDoorL05 v=156 mat=Interior 3 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    InteriorDoorL06 [mesh InteriorDoorL06 v=579 mat=Hardware] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLColor2 [mesh BodyDoorLColor2 v=868 mat=Paint 2 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLHandle01 [mesh BodyDoorLHandle01 v=263 mat=] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLHandle02 [mesh BodyDoorLHandle02 v=150 mat=Paint 2 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLMirror [mesh BodyDoorLMirror v=257 mat=Mirror] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLMirrorColor1 [mesh BodyDoorLMirrorColor1 v=384 mat=Paint 1 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLWindowGasket [mesh BodyDoorLWindowGasket v=397 mat=] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLWindow [mesh BodyDoorLWindow v=743 mat=Glass] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+    BodyDoorLMirrorColor2 [mesh BodyDoorLMirrorColor2 v=912 mat=Paint 2 Graphite] T=-1.09,0.99,-0.64 R=0,0,0,1 S=1,1,1
+  WheelFrontL T=0.98,-1.49,0.38 R=0.84,-0.22,-0.13,0.48 S=1,1,1
+    WheelFrontLRim [mesh  v=9051 mat=Rim2,Rim1] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelFrontLBrakePad [mesh WheelFrontLBrakePad v=1972 mat=Brake] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelFrontLBrakeDisc [mesh WheelFrontLBrakeDisc v=498 mat=Disc] T=0,0,0 R=0,0,0,1 S=1,1,1
+    (noname) [mesh  v=401 mat=Tireside,Tiretread] T=0,0,0 R=0,0,0,1 S=1,1,1
+  WheelFrontR T=-0.98,-1.48,0.38 R=0.37,-0.1,-0.24,0.89 S=1,1,1
+    WheelFrontRRim [mesh  v=9032 mat=Rim2,Rim1] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelFrontRBrakePad [mesh WheelFrontRBrakePad v=1970 mat=Brake] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelFrontRBrakeDisc [mesh WheelFrontRBrakeDisc v=500 mat=Disc] T=0,0,0 R=0,0,0,1 S=1,1,1
+    (noname) [mesh  v=401 mat=Tireside,Tiretread] T=0,0,0 R=0,0,0,1 S=1,1,1
+  WheelRearL T=0.98,1.31,0.38 R=-0.82,0,0,0.57 S=1,1,1
+    WheelRearLBrakeDisc [mesh WheelRearLBrakeDisc v=500 mat=Disc] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelRearLBrakePad [mesh WheelRearLBrakePad v=1972 mat=Brake] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelRearLRim [mesh  v=9048 mat=Rim2,Rim1] T=0,0,0 R=0,0,0,1 S=1,1,1
+    (noname) [mesh  v=401 mat=Tireside,Tiretread] T=0,0,0 R=0,0,0,1 S=1,1,1
+  WheelRearR T=-0.98,1.31,0.38 R=-0.46,0,0,0.89 S=1,1,1
+    WheelRearRBrakeDisc [mesh WheelRearRBrakeDisc v=500 mat=Disc] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelRearRBrakePad [mesh WheelRearRBrakePad v=1970 mat=Brake] T=0,0,0 R=0,0,0,1 S=1,1,1
+    WheelRearRRim [mesh  v=9022 mat=Rim2,Rim1] T=0,0,0 R=0,0,0,1 S=1,1,1
+    (noname) [mesh  v=401 mat=Tireside,Tiretread] T=0,0,0 R=0,0,0,1 S=1,1,1
+  Axles [mesh Axles v=212 mat=Mechanical] T=0,-0.09,0.38 R=0,0,0,1 S=1,1,1
+textures [
+  ':image/webp:512x512:28KB',
+  ':image/webp:512x512:13KB',
+  ':image/webp:1024x1024:171KB',
+  ':image/webp:512x128:2KB',
+  ':image/webp:64x32:1KB',
+  ':image/webp:32x32:0KB',
+  ':image/webp:1024x256:12KB',
+  ':image/webp:128x128:1KB',
+  ':image/webp:128x128:1KB',
+  ':image/webp:1024x1024:3KB',
+  ':image/webp:1024x1024:47KB',
+  ':image/webp:512x128:5KB',
+  ':image/webp:512x512:27KB'
+]
+anims 0 ext [
+  'EXT_meshopt_compression',
+  'EXT_texture_webp',
+  'KHR_materials_clearcoat',
+  'KHR_materials_emissive_strength',
+  'KHR_materials_iridescence',
+  'KHR_materials_transmission',
+  'KHR_texture_transform'
+]
