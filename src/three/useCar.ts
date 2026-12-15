@@ -6,8 +6,9 @@ import { ExplodeRig } from "./ExplodeRig";
 import { quality } from "./quality";
 
 export const MODEL_URL = modelUrl;
-// Meshopt-compressed GLB (decoder ships with drei, no network fetch); Draco disabled on purpose.
-useGLTF.preload(MODEL_URL, false, true);
+// Load the GLB when a scene actually mounts instead of prefetching it as soon
+// as a route module is evaluated. This avoids unnecessary downloads on pages
+// that do not render the vehicle. Meshopt decoding remains enabled.
 
 export interface CarHandle {
   scene: THREE.Group;
@@ -50,7 +51,7 @@ function tuneMaterials(root: THREE.Object3D) {
   });
 }
 
-/** Loads the real ASTRAL X-01 (optimised Car Concept GLB) and builds an independent rig for this instance. */
+/** Loads the real ASTRAL X-01 GLB and builds an independent rig for this instance. */
 export function useCar(): CarHandle {
   const gltf = useGLTF(MODEL_URL, false, true);
   const handle = useMemo<CarHandle>(() => {
